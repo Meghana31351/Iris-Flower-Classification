@@ -22,7 +22,11 @@ jobs:
 
       - name: Install dependencies
         run: |
-         pip install fastapi uvicorn numpy pandas scikit-learn
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
 
       - name: Run Python file
         run: python main.py
+
+
+    

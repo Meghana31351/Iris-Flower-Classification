@@ -25,4 +25,4 @@ jobs:
           pip install numpy pandas scikit-learn
 
       - name: Run Python file
-        run: python iris.py
+        run: python main.py

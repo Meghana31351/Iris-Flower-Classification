@@ -1,6 +1,10 @@
 pandas
 numpy
 scikit-learn
+joblib
+fastapi
+uvicorn
+jinja2
+python-multipart
 matplotlib
 streamlit
-joblib

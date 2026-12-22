@@ -1,6 +1,6 @@
 pandas
 numpy
-scikit-learn==1.7.2
+scikit-learn==1.10.0
 joblib
 fastapi
 uvicorn
